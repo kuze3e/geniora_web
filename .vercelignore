@@ -1,0 +1,8 @@
+/node_modules
+/storage/*.key
+/vendor
+/.git
+/.env
+/tests
+/*.pptx
+/public/images/members/*.pptx

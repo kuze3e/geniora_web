@@ -1,0 +1,45 @@
+@import 'tailwindcss';
+
+@theme {
+    --font-sans: 'Figtree', sans-serif;
+
+    --color-brand-red: #A8001E;
+    --color-brand-gold: #E5BF3A;
+    --color-brand-grey: #DBDBDB;
+}
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* Custom Base Styles */
+body {
+    background-color: var(--color-brand-grey);
+    color: #333;
+}
+
+.text-brand-red {
+    color: var(--color-brand-red);
+}
+
+.bg-brand-red {
+    background-color: var(--color-brand-red);
+}
+
+.border-brand-red {
+    border-color: var(--color-brand-red);
+}
+
+.text-brand-gold {
+    color: var(--color-brand-gold);
+}
+
+.bg-brand-gold {
+    background-color: var(--color-brand-gold);
+}
+
+.border-brand-gold {
+    border-color: var(--color-brand-gold);
+}
+
+.gradient-hero {
+    background: linear-gradient(135deg, var(--color-brand-red) 0%, #7a0016 100%);
+}
